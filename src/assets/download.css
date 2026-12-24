@@ -1,0 +1,43 @@
+/* Zugangsgeschützter Download: Button-Variante, Modal mit Formular, Status-Badge. */
+
+.badge-direct { background: color-mix(in srgb, var(--accent, #1c7d64) 18%, transparent); color: var(--accent, #1c7d64); }
+
+/* Download-Button (nutzt sonst die .btn-Stile) */
+.btn-dl { gap: .6rem; }
+.btn-dl small { display: block; font-size: .7rem; font-weight: 600; opacity: .85; line-height: 1; }
+
+/* Modal */
+.dl-overlay {
+  position: fixed; inset: 0; z-index: 90;
+  display: grid; place-items: center; padding: 20px;
+  background: rgba(10, 8, 25, .6); backdrop-filter: blur(4px);
+}
+.dl-overlay[hidden] { display: none; }
+.dl-box {
+  position: relative; width: 100%; max-width: 440px;
+  background: var(--card, #fff); color: inherit;
+  border: 1px solid rgba(120, 120, 160, .25); border-radius: 20px;
+  padding: 28px; box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
+}
+:root[data-theme="dark"] .dl-box, .dark .dl-box { background: #1a1730; }
+.dl-box h2 { margin: 0 0 6px; font-size: 1.25rem; }
+.dl-intro { margin: 0 0 16px; color: var(--muted, #667); font-size: .95rem; line-height: 1.5; }
+.dl-x {
+  position: absolute; top: 12px; right: 12px; width: 34px; height: 34px;
+  border: 0; border-radius: 10px; background: transparent; color: inherit;
+  font-size: 18px; cursor: pointer; opacity: .6;
+}
+.dl-x:hover { opacity: 1; background: rgba(120, 120, 160, .15); }
+#dl-form label { display: block; margin-bottom: 12px; font-size: .85rem; font-weight: 600; }
+#dl-form input {
+  display: block; width: 100%; margin-top: 5px; padding: 11px 13px; box-sizing: border-box;
+  border: 1px solid rgba(120, 120, 160, .35); border-radius: 12px;
+  background: rgba(255, 255, 255, .04); color: inherit; font-size: 1rem;
+}
+#dl-form input:focus { outline: 2px solid var(--accent, #1c7d64); outline-offset: 1px; border-color: transparent; }
+.dl-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 18px; }
+.dl-err { margin: 6px 0 0; color: #d23b36; font-size: .85rem; }
+.dl-err[hidden] { display: none; }
+.dl-privacy { margin: 14px 0 0; font-size: .78rem; color: var(--muted, #778); line-height: 1.4; }
+[data-dl-step][hidden] { display: none; }
+.btn[disabled] { opacity: .6; pointer-events: none; }

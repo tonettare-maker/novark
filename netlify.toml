@@ -1,0 +1,19 @@
+# Netlify-Konfiguration der Novark-Website.
+# Die Seite ist statisch (build.mjs -> dist/), plus Serverless-Functions für den
+# zugangsgeschützten Download (Formular -> Bestätigung per E-Mail -> Download).
+
+[build]
+  command = "node build.mjs"
+  publish = "dist"
+
+# Beim Bauen auf Netlify liegen die Links an der Wurzel (eigene Domain oder *.netlify.app).
+# SITE_URL am besten in den Netlify-Umgebungsvariablen setzen (z. B. https://novark.app),
+# damit Canonical-/OG-Links stimmen.
+[build.environment]
+  BASE = "/"
+
+[functions]
+  node_bundler = "esbuild"
+  # APK-Dateien liegen außerhalb von dist/ und werden nur über die download-Function
+  # ausgeliefert (nach Freigabe). included_files macht sie für die Function lesbar.
+  included_files = ["apk/**"]

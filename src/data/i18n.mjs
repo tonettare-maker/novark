@@ -10,7 +10,7 @@ export const T = {
     language: 'Sprache',
     footerTag: 'Apps, die den Alltag leichter machen.',
     footerNote: 'Keine Cookies. Kein Tracking.',
-    status: { soon: 'Bald verfügbar', testing: 'Im Test', live: 'Bei Google Play' },
+    status: { soon: 'Bald verfügbar', testing: 'Im Test', live: 'Bei Google Play', direct: 'Verfügbar' },
     more: 'Mehr erfahren',
     home: {
       title: 'Novark – Apps, die den Alltag leichter machen',
@@ -77,7 +77,7 @@ export const T = {
       title: 'Datenschutz', desc: 'Datenschutz bei Novark und allen Novark-Apps.',
       lead: 'Datenschutz ist bei uns keine Fußnote, sondern Grundprinzip.',
       site: 'Diese Website',
-      siteText: 'Diese Website setzt keine Cookies, nutzt keine Analyse-Tools und lädt keine Inhalte von Drittanbietern außer Schriftarten von Google Fonts. Der Hoster (GitHub Pages) verarbeitet technisch notwendige Server-Logs, z. B. die IP-Adresse.',
+      siteText: 'Diese Website setzt keine Cookies, nutzt keine Analyse-Tools und lädt keine Inhalte von Drittanbietern außer Schriftarten von Google Fonts. Der Hoster (Netlify) verarbeitet technisch notwendige Server-Logs, z. B. die IP-Adresse. Beim Download einer App speichern wir Name und E-Mail, um den Zugang freizugeben.',
       principles: 'Unsere Grundsätze',
       principlesList: ['Keine Werbung und keine Werbe-IDs.', 'Keine Tracker oder Analyse-SDKs in unseren Apps.', 'Wir verkaufen keine Daten – niemals.', 'Nur die Daten, die eine App für ihre Funktion braucht.', 'Konto-Löschung jederzeit direkt in der App.'],
       perApp: 'Datenschutzerklärungen der Apps',
@@ -111,6 +111,42 @@ export const T = {
       heading: 'Angaben gemäß § 5 DDG', addrRef: 'Postanschrift: siehe Impressum', contact: 'Kontakt', resp: 'Verantwortlich für den Inhalt',
       note: 'Novark ist die Marke, unter der die oben genannte Person Apps veröffentlicht.'
     },
+    dl: {
+      android: 'Für Android herunterladen', androidSmall: 'APK · direkt',
+      web: 'Als Web-App öffnen', webSmall: 'Web',
+      heroNote: 'Android: direkt installieren. iPhone & Computer: als Web-App.',
+      install: 'Installationsanleitung',
+      formTitle: 'Kurz vorstellen, bitte',
+      formIntro: 'Damit wir wissen, wer die App nutzt: Name und E-Mail eintragen. Du bekommst Zugang, sobald wir die Anfrage bestätigen.',
+      vorname: 'Vorname', nachname: 'Nachname', email: 'E-Mail',
+      submit: 'Zugang anfragen', cancel: 'Abbrechen', ok: 'Alles klar',
+      pendingTitle: 'Anfrage gesendet ✓',
+      pendingText: 'Danke! Sobald wir deine Anfrage bestätigt haben, kannst du die App herunterladen – geh dann einfach wieder auf diese Seite und tippe erneut auf „Herunterladen“.',
+      invalid: 'Bitte alle Felder korrekt ausfüllen.',
+      error: 'Etwas ist schiefgelaufen. Bitte später erneut versuchen.',
+      privacyNote: 'Deine Angaben nutzen wir nur, um den Zugang freizugeben. Keine Werbung, keine Weitergabe.'
+    },
+    install: {
+      title: 'So installierst du die App', lead: 'Android, iPhone und Computer – in wenigen Schritten.',
+      android: [
+        'Tippe auf „Für Android herunterladen“ und fülle das kurze Formular aus.',
+        'Sobald wir bestätigt haben, tippe erneut auf „Herunterladen“ – die APK-Datei wird geladen.',
+        'Öffne die heruntergeladene Datei. Android fragt eventuell nach der Erlaubnis „Unbekannte Apps installieren“ – erlaube es für deinen Browser.',
+        'Bestätige die Installation. Fertig – die App liegt jetzt auf deinem Startbildschirm.'
+      ],
+      iphone: [
+        'Auf dem iPhone/iPad gibt es keine APK – nutze die Web-App.',
+        'Tippe auf „Als Web-App öffnen“ (in Safari).',
+        'Tippe auf das Teilen-Symbol und dann auf „Zum Home-Bildschirm“.',
+        'Die App erscheint wie eine normale App auf dem Bildschirm.'
+      ],
+      computerTitle: 'Computer (Windows/Mac)',
+      computer: [
+        'Tippe auf „Als Web-App öffnen“ – sie läuft direkt im Browser.',
+        'Zum „Installieren“: im Browser (Chrome/Edge) auf das Installations-Symbol in der Adressleiste klicken.'
+      ],
+      note: 'Hinweis: Die Android-App aktualisiert sich nicht automatisch. Bei einer neuen Version lädst du die APK einfach neu herunter – deine Daten bleiben erhalten.'
+    },
     notFound: { title: 'Seite nicht gefunden', text: 'Diese Seite gibt es nicht (mehr). Vielleicht hilft dir einer dieser Links weiter:', home: 'Zur Startseite' }
   },
 
@@ -121,7 +157,7 @@ export const T = {
     language: 'Language',
     footerTag: 'Apps that make everyday life easier.',
     footerNote: 'No cookies. No tracking.',
-    status: { soon: 'Coming soon', testing: 'In testing', live: 'On Google Play' },
+    status: { soon: 'Coming soon', testing: 'In testing', live: 'On Google Play', direct: 'Available' },
     more: 'Learn more',
     home: {
       title: 'Novark – Apps that make everyday life easier',
@@ -188,7 +224,7 @@ export const T = {
       title: 'Privacy', desc: 'Privacy at Novark and in all Novark apps.',
       lead: "Privacy isn't a footnote for us – it's a founding principle.",
       site: 'This website',
-      siteText: 'This website sets no cookies, uses no analytics and loads no third-party content except fonts from Google Fonts. The host (GitHub Pages) processes technically necessary server logs, such as the IP address.',
+      siteText: 'This website sets no cookies, uses no analytics and loads no third-party content except fonts from Google Fonts. The host (Netlify) processes technically necessary server logs, such as the IP address. When you download an app, we store your name and email to grant access.',
       principles: 'Our principles',
       principlesList: ['No ads and no advertising IDs.', 'No trackers or analytics SDKs in our apps.', 'We never sell data – ever.', 'Only the data an app needs to work.', 'Account deletion right in the app, at any time.'],
       perApp: 'App privacy policies',
@@ -222,6 +258,42 @@ export const T = {
       heading: 'Information according to § 5 DDG (German law)', addrRef: 'Postal address: see legal notice', contact: 'Contact', resp: 'Responsible for content',
       note: 'Novark is the brand under which the person named above publishes apps.'
     },
+    dl: {
+      android: "Download for Android", androidSmall: "APK · direct",
+      web: "Open as web app", webSmall: "Web",
+      heroNote: "Android: install directly. iPhone & computer: as a web app.",
+      install: "How to install",
+      formTitle: "A quick hello, please",
+      formIntro: "So we know who's using the app: enter your name and email. You'll get access as soon as we confirm the request.",
+      vorname: "First name", nachname: "Last name", email: "Email",
+      submit: "Request access", cancel: "Cancel", ok: "Got it",
+      pendingTitle: "Request sent ✓",
+      pendingText: "Thanks! Once we've confirmed your request, you can download the app – just come back to this page and tap “Download” again.",
+      invalid: "Please fill in all fields correctly.",
+      error: "Something went wrong. Please try again later.",
+      privacyNote: "We only use your details to grant access. No ads, no sharing."
+    },
+    install: {
+      title: "How to install the app", lead: "Android, iPhone and computer – in a few steps.",
+      android: [
+        "Tap “Download for Android” and fill in the short form.",
+        "Once we confirm, tap “Download” again – the APK file downloads.",
+        "Open the downloaded file. Android may ask for permission to “install unknown apps” – allow it for your browser.",
+        "Confirm the install. Done – the app is now on your home screen."
+      ],
+      iphone: [
+        "On iPhone/iPad there's no APK – use the web app.",
+        "Tap “Open as web app” (in Safari).",
+        "Tap the Share icon, then “Add to Home Screen”.",
+        "The app appears like a normal app on your screen."
+      ],
+      computerTitle: "Computer (Windows/Mac)",
+      computer: [
+        "Tap “Open as web app” – it runs right in your browser.",
+        "To “install” it: in your browser (Chrome/Edge) click the install icon in the address bar."
+      ],
+      note: "Note: the Android app does not auto-update. For a new version, simply download the APK again – your data is kept."
+    },
     notFound: { title: 'Page not found', text: "This page doesn't exist (anymore). Maybe one of these links helps:", home: 'Go to homepage' }
   },
 
@@ -232,7 +304,7 @@ export const T = {
     language: 'Gjuha',
     footerTag: 'App që e bëjnë jetën e përditshme më të lehtë.',
     footerNote: 'Pa cookies. Pa gjurmim.',
-    status: { soon: 'Së shpejti', testing: 'Në testim', live: 'Në Google Play' },
+    status: { soon: 'Së shpejti', testing: 'Në testim', live: 'Në Google Play', direct: 'E disponueshme' },
     more: 'Më shumë',
     home: {
       title: 'Novark – App që e bëjnë jetën më të lehtë',
@@ -299,7 +371,7 @@ export const T = {
       title: 'Privatësia', desc: 'Privatësia te Novark dhe në të gjitha app-et e Novark.',
       lead: 'Për ne privatësia nuk është shënim në fund të faqes – është parim themelor.',
       site: 'Kjo faqe interneti',
-      siteText: 'Kjo faqe nuk vendos cookies, nuk përdor mjete analize dhe nuk ngarkon përmbajtje nga palë të treta, përveç fonteve nga Google Fonts. Hostuesi (GitHub Pages) përpunon log-et e nevojshme teknike të serverit, p.sh. adresën IP.',
+      siteText: 'Kjo faqe nuk vendos cookies, nuk përdor mjete analize dhe nuk ngarkon përmbajtje nga palë të treta, përveç fonteve nga Google Fonts. Hostuesi (Netlify) përpunon log-et e nevojshme teknike të serverit, p.sh. adresën IP. Kur shkarkon një app, ruajmë emrin dhe email-in për të dhënë qasjen.',
       principles: 'Parimet tona',
       principlesList: ['Pa reklama dhe pa ID reklamash.', 'Pa gjurmues ose SDK analize në app-et tona.', 'Nuk shesim të dhëna – kurrë.', 'Vetëm të dhënat që i duhen app-it për të funksionuar.', 'Fshirja e llogarisë direkt në app, në çdo kohë.'],
       perApp: 'Politikat e privatësisë së app-eve',
@@ -332,6 +404,42 @@ export const T = {
       title: 'Njoftim ligjor', desc: 'Njoftimi ligjor (Impressum) i Novark.',
       heading: 'Të dhëna sipas § 5 DDG (ligji gjerman)', addrRef: 'Adresa postare: shih njoftimin ligjor', contact: 'Kontakti', resp: 'Përgjegjës për përmbajtjen',
       note: 'Novark është marka me të cilën personi i mësipërm publikon app-e.'
+    },
+    dl: {
+      android: 'Shkarko për Android', androidSmall: 'APK · direkt',
+      web: 'Hape si web app', webSmall: 'Web',
+      heroNote: 'Android: instalim direkt. iPhone & kompjuter: si web app.',
+      install: 'Si ta instaloni',
+      formTitle: 'Një prezantim i shkurtër, të lutem',
+      formIntro: 'Që të dimë kush e përdor app-in: shkruaj emrin dhe email-in. Merr qasje sapo ta konfirmojmë kërkesën.',
+      vorname: 'Emri', nachname: 'Mbiemri', email: 'Email',
+      submit: 'Kërko qasje', cancel: 'Anulo', ok: 'Në rregull',
+      pendingTitle: 'Kërkesa u dërgua ✓',
+      pendingText: 'Faleminderit! Sapo ta konfirmojmë kërkesën, mund ta shkarkosh app-in – kthehu te kjo faqe dhe prek sërish „Shkarko“.',
+      invalid: 'Të lutem plotëso saktë të gjitha fushat.',
+      error: 'Diçka shkoi keq. Provo sërish më vonë.',
+      privacyNote: 'Të dhënat i përdorim vetëm për të dhënë qasjen. Pa reklama, pa shpërndarje.'
+    },
+    install: {
+      title: 'Si ta instaloni app-in', lead: 'Android, iPhone dhe kompjuter – me pak hapa.',
+      android: [
+        'Prek „Shkarko për Android“ dhe plotëso formularin e shkurtër.',
+        'Sapo ta konfirmojmë, prek sërish „Shkarko“ – shkarkohet skedari APK.',
+        'Hap skedarin e shkarkuar. Android mund të kërkojë lejen „instalo app të panjohura“ – lejoje për browser-in tënd.',
+        'Konfirmo instalimin. Gati – app-i është në ekranin kryesor.'
+      ],
+      iphone: [
+        'Në iPhone/iPad s’ka APK – përdor web app-in.',
+        'Prek „Hape si web app“ (në Safari).',
+        'Prek ikonën e ndarjes (Share), pastaj „Shto në ekranin kryesor“.',
+        'App-i shfaqet si një app normal në ekran.'
+      ],
+      computerTitle: 'Kompjuter (Windows/Mac)',
+      computer: [
+        'Prek „Hape si web app“ – hapet direkt në browser.',
+        'Për ta „instaluar“: në browser (Chrome/Edge) kliko ikonën e instalimit te shiriti i adresës.'
+      ],
+      note: 'Shënim: app-i Android nuk përditësohet vetë. Për një version të ri, thjesht shkarko APK-në sërish – të dhënat ruhen.'
     },
     notFound: { title: 'Faqja nuk u gjet', text: 'Kjo faqe nuk ekziston (më). Ndoshta të ndihmon një nga këto linqe:', home: 'Te faqja kryesore' }
   }

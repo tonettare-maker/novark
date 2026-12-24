@@ -1,2 +1,6 @@
 dist/
 node_modules/
+.netlify
+
+# Signierte APKs nur lokal/auf Netlify, nie im öffentlichen Repo (Download nur nach Freigabe)
+apk/*.apk

@@ -30,6 +30,10 @@ Ergebnis liegt in `dist/`. Links richten sich nach `site.config.mjs` (`siteUrl`,
 2. Grafiken ablegen: `src/assets/apps/<id>/icon-256.webp` und `src/assets/apps/<id>/<de|en|sq>/1.webp … 4.webp`.
    Am einfachsten PNGs dort ablegen und `tools/make-assets.cjs` anpassen/ausführen.
 3. Datenschutzerklärung der App als `src/data/<id>-privacy.html` ablegen (gleiches Format wie bei FamilyKeep: Blöcke `<div data-lang="de|en|sq">`).
+   Optional pro App (Beispiel: `notenbuch` in `apps.json`):
+   - `heroNote` (`de/en/sq`): eigener Hinweis unter den Buttons statt „Android: direkt installieren …“ – z. B. für reine Web-Apps.
+   - `del` (`de/en/sq` mit `steps`, `inAppNote`, `partial`): eigene Texte für die Seite „Konto löschen“.
+   - Ohne `download` gibt es keinen APK-Button; mit `webUrl` erscheint „Als Web-App öffnen“.
 4. `node build.mjs` – fertig. Es entstehen automatisch App-Seite, „Konto löschen“-Seite und Datenschutzseite in allen 3 Sprachen.
 
 **Wenn FamilyKeep live geht:** in `apps.json` `"status": "live"` setzen und neu veröffentlichen.

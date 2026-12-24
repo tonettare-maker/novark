@@ -38,6 +38,7 @@ const I = {
   trash: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
   lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/>',
   play: '<path d="M7 4.5v15a1 1 0 001.5.9l12-7.5a1 1 0 000-1.8l-12-7.5A1 1 0 007 4.5z"/>',
+  download: '<path d="M12 3v12M8 11l4 4 4-4"/><path d="M4 21h16"/>',
 };
 const icon = (n, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[n]}</svg>`;
 const playIcon = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">${I.play}</svg>`;
@@ -83,6 +84,37 @@ function loadPrivacy(app) {
 const PRIVACY = Object.fromEntries(APPS.map((a) => [a.id, loadPrivacy(a)]));
 const CONTACT = PRIVACY[APPS[0].id].contact;
 
+// ---------------------------------------------------------------- Download-UI (Modal + Netlify-Formular)
+function downloadUI(t) {
+  const d = t.dl;
+  return `
+<div class="dl-overlay" id="dl-modal" hidden>
+  <div class="dl-box" role="dialog" aria-modal="true" aria-labelledby="dl-title">
+    <button class="dl-x" type="button" data-dl-close aria-label="${d.cancel}">✕</button>
+    <div data-dl-step="form">
+      <h2 id="dl-title">${d.formTitle}</h2>
+      <p class="dl-intro">${d.formIntro}</p>
+      <form id="dl-form" novalidate>
+        <label>${d.vorname}<input id="dl-vorname" name="vorname" type="text" required autocomplete="given-name"></label>
+        <label>${d.nachname}<input id="dl-nachname" name="nachname" type="text" required autocomplete="family-name"></label>
+        <label>${d.email}<input id="dl-email" name="email" type="email" required autocomplete="email"></label>
+        <p class="dl-err" id="dl-error" hidden data-msg-invalid="${esc(d.invalid)}" data-msg-error="${esc(d.error)}"></p>
+        <div class="dl-actions">
+          <button type="button" class="btn btn-ghost" data-dl-close>${d.cancel}</button>
+          <button type="submit" class="btn btn-primary" id="dl-submit">${d.submit}</button>
+        </div>
+      </form>
+      <p class="dl-privacy">${d.privacyNote}</p>
+    </div>
+    <div data-dl-step="pending" hidden>
+      <h2>${d.pendingTitle}</h2>
+      <p class="dl-intro">${d.pendingText}</p>
+      <div class="dl-actions"><button type="button" class="btn btn-primary" data-dl-close>${d.ok}</button></div>
+    </div>
+  </div>
+</div>`;
+}
+
 // ---------------------------------------------------------------- Layout
 function layout({ lang, route, title, desc, body, pageClass = '', noindex = false }) {
   const t = T[lang];
@@ -121,8 +153,10 @@ function layout({ lang, route, title, desc, body, pageClass = '', noindex = fals
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap">
   <link rel="stylesheet" href="${u('assets/style.css')}?v=${VERSION}">
+  <link rel="stylesheet" href="${u('assets/download.css')}?v=${VERSION}">
   <script>try{var t=localStorage.getItem('nv-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
   <script defer src="${u('assets/main.js')}?v=${VERSION}"></script>
+  <script defer src="${u('assets/download.js')}?v=${VERSION}"></script>
 </head>
 <body class="${pageClass}">
 <a class="skip" href="#main">${t.skip}</a>
@@ -166,6 +200,7 @@ ${body}
   </div>
   <div class="wrap footer-bottom"><span>© ${new Date().getFullYear()} Novark</span><a href="${mailto()}">${cfg.email}</a></div>
 </footer>
+${downloadUI(t)}
 </body>
 </html>
 `;
@@ -300,7 +335,10 @@ ${divider}
       : `<span class="btn btn-play is-disabled" aria-disabled="true">${playIcon}<span><small>Google Play</small>${t.app.soonBtn}</span></span>`;
 
     const webBtn = app.webUrl
-      ? `<a class="btn btn-web" href="${app.webUrl}" target="_blank" rel="noopener">${icon('globe')}<span><small>${t.app.webSmall}</small>${t.app.web}</span></a>`
+      ? `<a class="btn btn-web" href="${app.webUrl}" target="_blank" rel="noopener">${icon('globe')}<span><small>${t.dl.webSmall}</small>${t.dl.web}</span></a>`
+      : '';
+    const dlBtn = app.download
+      ? `<button type="button" class="btn btn-primary btn-dl" data-download data-app="${app.id}">${icon('download')}<span><small>${t.dl.androidSmall}${app.download.size ? ' · ' + app.download.size : ''}</small>${t.dl.android}</span></button>`
       : '';
 
     add(lang, `apps/${app.id}/`, {
@@ -313,7 +351,8 @@ ${divider}
       ${statusBadge(lang, app.status)}
       <h1>${app.name}</h1>
       <p class="lead">${app.tagline[lang]}</p>
-      <div class="actions">${playBtn}${webBtn}</div>${app.webUrl ? `<p class="web-note">${t.app.webNote}</p>` : ''}
+      <div class="actions">${dlBtn}${webBtn}</div>
+      <p class="web-note"><a href="${u(`${lang}/install/`)}">${t.dl.install}</a> · ${app.heroNote?.[lang] ?? t.dl.heroNote}</p>
     </div>
   </div>
   ${chevrons}
@@ -392,15 +431,15 @@ ${app.status === 'testing' ? `<section class="section tight"><div class="wrap"><
 <section class="section"><div class="wrap narrow prose">
   <div class="card">
     <h2>${icon('trash')} ${t.del.inApp}</h2>
-    <ol class="steps">${t.del.steps.map((s) => `<li>${fill(s, app)}</li>`).join('')}</ol>
-    <p class="muted">${t.del.inAppNote}</p>
+    <ol class="steps">${(app.del?.[lang]?.steps ?? t.del.steps).map((s) => `<li>${fill(s, app)}</li>`).join('')}</ol>
+    <p class="muted">${app.del?.[lang]?.inAppNote ?? t.del.inAppNote}</p>
   </div>
   <div class="card">
     <h2>${icon('mail')} ${t.del.byMail}</h2>
     <p>${t.del.byMailText}</p>
     <p><a class="btn btn-ghost" href="${mailto(fill(t.del.mailSubject, app))}">${t.del.mailBtn}</a></p>
   </div>
-  <p class="muted">${t.del.partial}</p>
+  <p class="muted">${app.del?.[lang]?.partial ?? t.del.partial}</p>
   <p><a class="link-arrow back" href="${u(`${lang}/apps/${app.id}/`)}">${icon('left')} ${fill(t.del.back, app)}</a></p>
 </div></section>`,
     });
@@ -452,6 +491,18 @@ ${app.status === 'testing' ? `<section class="section tight"><div class="wrap"><
 </div></section>`,
   });
 
+  // Installationsanleitung
+  add(lang, 'install/', {
+    title: t.install.title, desc: t.install.lead,
+    body: `${pageHead(t.install.title, t.install.lead)}
+<section class="section"><div class="wrap narrow prose">
+  <div class="card"><h2>${icon('check')} Android</h2><ol class="steps">${t.install.android.map((s) => `<li>${s}</li>`).join('')}</ol></div>
+  <div class="card"><h2>${icon('check')} iPhone / iPad</h2><ol class="steps">${t.install.iphone.map((s) => `<li>${s}</li>`).join('')}</ol></div>
+  <div class="card"><h2>${icon('check')} ${t.install.computerTitle}</h2><ol class="steps">${t.install.computer.map((s) => `<li>${s}</li>`).join('')}</ol></div>
+  <p class="muted">${t.install.note}</p>
+</div></section>`,
+  });
+
   // Impressum
   add(lang, 'impressum/', {
     title: t.impressum.title, desc: t.impressum.desc, noindex: true,
@@ -480,6 +531,8 @@ for (const p of pages) write(path.join(p.lang, p.route, 'index.html'), layout(p)
 
 // Assets kopieren (Originale behalten)
 fs.cpSync(path.join(SRC, 'assets'), path.join(OUT, 'assets'), { recursive: true });
+// Gehostete Web-Apps (PWA-Builds), z. B. /web/kohaetrajnimit/
+if (fs.existsSync(path.join(SRC, 'web'))) fs.cpSync(path.join(SRC, 'web'), path.join(OUT, 'web'), { recursive: true });
 
 // Startseite: Sprache wählen und weiterleiten
 write('index.html', `<!doctype html>

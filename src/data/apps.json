@@ -4,10 +4,20 @@
     "name": "FamilyKeep",
     "package": "com.novark.familykeep",
     "webUrl": "https://tonettare-maker.github.io/familykeep/",
-    "status": "testing",
+    "status": "direct",
+    "download": {
+      "apk": "familykeep.apk",
+      "version": "1.0.1",
+      "size": "3,9 MB"
+    },
     "accent": "#1c7d64",
     "icon": "assets/apps/familykeep/icon-256.webp",
-    "screenshots": ["1.webp", "2.webp", "3.webp", "4.webp"],
+    "screenshots": [
+      "1.webp",
+      "2.webp",
+      "3.webp",
+      "4.webp"
+    ],
     "privacySource": "familykeep-privacy.html",
     "video": {
       "src": "assets/apps/familykeep/video/familykeep-de.mp4",
@@ -30,10 +40,6 @@
         }
       }
     },
-    "testing": {
-      "group": "https://groups.google.com/g/familykeep-testers",
-      "optin": "https://play.google.com/apps/testing/com.novark.familykeep"
-    },
     "tagline": {
       "de": "Fristen, Verträge und Dokumente der Familie im Blick.",
       "en": "Your family's deadlines, contracts and documents in one place.",
@@ -46,29 +52,370 @@
     },
     "features": {
       "de": [
-        ["Fristen & Termine", "Verträge, Ausweise, Versicherungen, Termine – sortiert nach Kategorie und Familienmitglied."],
-        ["Pünktliche Erinnerungen", "Exakte Benachrichtigungen mit frei wählbarer Vorwarnzeit, auch nach einem Neustart."],
-        ["Dokumente als Foto", "Fotografiere Verträge oder Ausweise und hab sie immer griffbereit."],
-        ["Ein Konto für die Familie", "Alle sehen dieselben Einträge – synchronisiert auf jedem Gerät."],
-        ["Kosten im Überblick", "Statistiken zeigen, was Verträge und Abos im Jahr kosten."],
-        ["Deine Daten, deine Regeln", "Backup-Export, Konto-Löschung per Tipp, keine Werbung, kein Tracking."]
+        [
+          "Fristen & Termine",
+          "Verträge, Ausweise, Versicherungen, Termine – sortiert nach Kategorie und Familienmitglied."
+        ],
+        [
+          "Pünktliche Erinnerungen",
+          "Exakte Benachrichtigungen mit frei wählbarer Vorwarnzeit, auch nach einem Neustart."
+        ],
+        [
+          "Dokumente als Foto",
+          "Fotografiere Verträge oder Ausweise und hab sie immer griffbereit."
+        ],
+        [
+          "Ein Konto für die Familie",
+          "Alle sehen dieselben Einträge – synchronisiert auf jedem Gerät."
+        ],
+        [
+          "Kosten im Überblick",
+          "Statistiken zeigen, was Verträge und Abos im Jahr kosten."
+        ],
+        [
+          "Deine Daten, deine Regeln",
+          "Backup-Export, Konto-Löschung per Tipp, keine Werbung, kein Tracking."
+        ]
       ],
       "en": [
-        ["Deadlines & appointments", "Contracts, IDs, insurance, appointments – sorted by category and family member."],
-        ["Reminders on time", "Exact notifications with a lead time you choose, even after a restart."],
-        ["Documents as photos", "Snap contracts or IDs and keep them close at hand."],
-        ["One account for the family", "Everyone sees the same entries – synced on every device."],
-        ["Costs at a glance", "Statistics show what contracts and subscriptions cost per year."],
-        ["Your data, your rules", "Backup export, one-tap account deletion, no ads, no tracking."]
+        [
+          "Deadlines & appointments",
+          "Contracts, IDs, insurance, appointments – sorted by category and family member."
+        ],
+        [
+          "Reminders on time",
+          "Exact notifications with a lead time you choose, even after a restart."
+        ],
+        [
+          "Documents as photos",
+          "Snap contracts or IDs and keep them close at hand."
+        ],
+        [
+          "One account for the family",
+          "Everyone sees the same entries – synced on every device."
+        ],
+        [
+          "Costs at a glance",
+          "Statistics show what contracts and subscriptions cost per year."
+        ],
+        [
+          "Your data, your rules",
+          "Backup export, one-tap account deletion, no ads, no tracking."
+        ]
       ],
       "sq": [
-        ["Afate dhe termine", "Kontrata, dokumente, sigurime, termine – të renditura sipas kategorisë dhe anëtarit të familjes."],
-        ["Kujtesa në kohë", "Njoftime të sakta me paralajmërim sa ta zgjedhësh vetë, edhe pas rinisjes së telefonit."],
-        ["Dokumente si foto", "Fotografo kontratat ose dokumentet dhe mbaji gjithmonë pranë."],
-        ["Një llogari për familjen", "Të gjithë shohin të njëjtat shënime – të sinkronizuara në çdo pajisje."],
-        ["Kostot me një shikim", "Statistikat tregojnë sa kushtojnë kontratat dhe abonimet në vit."],
-        ["Të dhënat e tua, rregullat e tua", "Eksport i backup-it, fshirje e llogarisë me një prekje, pa reklama, pa gjurmim."]
+        [
+          "Afate dhe termine",
+          "Kontrata, dokumente, sigurime, termine – të renditura sipas kategorisë dhe anëtarit të familjes."
+        ],
+        [
+          "Kujtesa në kohë",
+          "Njoftime të sakta me paralajmërim sa ta zgjedhësh vetë, edhe pas rinisjes së telefonit."
+        ],
+        [
+          "Dokumente si foto",
+          "Fotografo kontratat ose dokumentet dhe mbaji gjithmonë pranë."
+        ],
+        [
+          "Një llogari për familjen",
+          "Të gjithë shohin të njëjtat shënime – të sinkronizuara në çdo pajisje."
+        ],
+        [
+          "Kostot me një shikim",
+          "Statistikat tregojnë sa kushtojnë kontratat dhe abonimet në vit."
+        ],
+        [
+          "Të dhënat e tua, rregullat e tua",
+          "Eksport i backup-it, fshirje e llogarisë me një prekje, pa reklama, pa gjurmim."
+        ]
       ]
+    }
+  },
+  {
+    "id": "notenbuch",
+    "name": "Mein Notenbuch",
+    "package": "app.novark.notenbuch",
+    "webUrl": "https://mein-notenbuch-yd4b.netlify.app/",
+    "status": "direct",
+    "download": {
+      "apk": "notenbuch.apk",
+      "version": "1.0.0",
+      "size": "3,5 MB"
+    },
+    "video": {
+      "src": "assets/apps/notenbuch/video/notenbuch-de.mp4",
+      "poster": "assets/apps/notenbuch/video/poster.webp",
+      "teaser": "assets/apps/notenbuch/video/teaser.mp4",
+      "teaserPoster": "assets/apps/notenbuch/video/teaser-poster.webp",
+      "lang": "de"
+    },
+    "accent": "#5B3FE0",
+    "icon": "assets/apps/notenbuch/icon-256.webp",
+    "screenshots": [
+      "1.webp",
+      "2.webp",
+      "3.webp",
+      "4.webp"
+    ],
+    "privacySource": "notenbuch-privacy.html",
+    "tagline": {
+      "de": "Alle Noten im Blick – Durchschnitt automatisch berechnet.",
+      "en": "All your grades at a glance – averages calculated automatically.",
+      "sq": "Të gjitha notat me një shikim – mesatarja llogaritet vetë."
+    },
+    "description": {
+      "de": "Mein Notenbuch ist das Notenheft fürs Gymnasium: Klassenarbeiten, Tests und mündliche Noten eintragen, und die App rechnet Fach- und Gesamtdurchschnitt aus – mit Tendenzen wie 2- oder 1-2, eigener Gewichtung pro Fach und getrennt nach Halbjahren. Auf iPhone, iPad und im Browser dieselben Daten, ohne Werbung und ohne Tracking.",
+      "en": "Mein Notenbuch is a grade book for German secondary school (Gymnasium): enter class tests, quizzes and oral grades, and the app works out subject and overall averages – with tendencies like 2- or 1-2, your own weighting per subject and split by half-year. The same data on iPhone, iPad and in the browser, with no ads and no tracking. The app is in German.",
+      "sq": "Mein Notenbuch është fletorja e notave për gjimnazin gjerman: shkruaj provimet me shkrim, testet dhe notat me gojë, dhe app-i llogarit mesataren e çdo lënde dhe atë të përgjithshme – me tendenca si 2- ose 1-2, peshë të veçantë për çdo lëndë dhe sipas gjysmëvjetorëve. Të njëjtat të dhëna në iPhone, iPad dhe në shfletues, pa reklama dhe pa gjurmim. App-i është në gjermanisht."
+    },
+    "features": {
+      "de": [
+        [
+          "Noten in Sekunden",
+          "Note wie 2-, 3+ oder 1-2 eintippen, Art und Fach wählen – fertig."
+        ],
+        [
+          "Durchschnitt automatisch",
+          "Klassenarbeiten und Sonstiges mit eigener Gewichtung, z. B. 60/40, pro Fach einstellbar."
+        ],
+        [
+          "Was brauche ich?",
+          "Zeigt, welche Note du in der nächsten Klassenarbeit brauchst, um dein Ziel zu erreichen."
+        ],
+        [
+          "Termine im Blick",
+          "Klassenarbeiten und Tests eintragen – die nächste steht immer oben."
+        ],
+        [
+          "Halbjahre & Statistik",
+          "Getrennte Durchschnitte pro Halbjahr und ein Notenverlauf Monat für Monat."
+        ],
+        [
+          "Überall dieselben Daten",
+          "iPhone, iPad und Browser synchron, startet auch offline. Export als CSV oder JSON."
+        ]
+      ],
+      "en": [
+        [
+          "Grades in seconds",
+          "Type a grade like 2-, 3+ or 1-2, pick the type and subject – done."
+        ],
+        [
+          "Automatic averages",
+          "Class tests and other grades with your own weighting, e.g. 60/40, per subject."
+        ],
+        [
+          "What do I need?",
+          "Shows which grade you need in the next class test to reach your goal."
+        ],
+        [
+          "Dates at a glance",
+          "Add class tests and quizzes – the next one is always on top."
+        ],
+        [
+          "Half-years & statistics",
+          "Separate averages per half-year and a month-by-month grade trend."
+        ],
+        [
+          "The same data everywhere",
+          "iPhone, iPad and browser in sync, also starts offline. Export as CSV or JSON."
+        ]
+      ],
+      "sq": [
+        [
+          "Notat në pak sekonda",
+          "Shkruaj notën si 2-, 3+ ose 1-2, zgjidh llojin dhe lëndën – gati."
+        ],
+        [
+          "Mesatarja vetë",
+          "Provimet me shkrim dhe notat e tjera me peshën tënde, p.sh. 60/40, për çdo lëndë."
+        ],
+        [
+          "Çfarë më duhet?",
+          "Tregon çfarë note të duhet në provimin e ardhshëm për të arritur synimin."
+        ],
+        [
+          "Terminet me një shikim",
+          "Shkruaj provimet dhe testet – i radhës është gjithmonë lart."
+        ],
+        [
+          "Gjysmëvjetorët dhe statistika",
+          "Mesatare të veçanta për çdo gjysmëvjetor dhe ecuria e notave muaj pas muaji."
+        ],
+        [
+          "Të njëjtat të dhëna kudo",
+          "iPhone, iPad dhe shfletuesi të sinkronizuar, hapet edhe offline. Eksport si CSV ose JSON."
+        ]
+      ]
+    },
+    "del": {
+      "de": {
+        "steps": [
+          "Öffne {app} und melde dich an.",
+          "Gehe zu <b>Einstellungen</b> und scrolle nach unten zu <b>Konto löschen</b>.",
+          "Tippe auf <b>„Konto und alle Daten löschen“</b> und bestätige mit deinem Passwort."
+        ],
+        "inAppNote": "Konto, Noten, Fächer, Schuljahre und Termine werden sofort von unseren Servern entfernt.",
+        "partial": "Nur einzelne Daten löschen? Noten, Fächer und Termine kannst du in der App jederzeit einzeln löschen."
+      },
+      "en": {
+        "steps": [
+          "Open {app} and sign in.",
+          "Go to <b>Einstellungen</b> (Settings) and scroll down to <b>Konto löschen</b>.",
+          "Tap <b>„Konto und alle Daten löschen“</b> and confirm with your password."
+        ],
+        "inAppNote": "Your account, grades, subjects, school years and dates are removed from our servers immediately.",
+        "partial": "Only want to delete some data? You can delete grades, subjects and dates individually in the app at any time."
+      },
+      "sq": {
+        "steps": [
+          "Hap {app} dhe kyçu.",
+          "Shko te <b>Einstellungen</b> (Cilësimet) dhe lëviz poshtë te <b>Konto löschen</b>.",
+          "Prek <b>„Konto und alle Daten löschen“</b> dhe konfirmo me fjalëkalimin."
+        ],
+        "inAppNote": "Llogaria, notat, lëndët, vitet shkollore dhe terminet hiqen menjëherë nga serverët tanë.",
+        "partial": "Do të fshish vetëm disa të dhëna? Notat, lëndët dhe terminet mund t'i fshish një nga një në app në çdo kohë."
+      }
+    }
+  },
+  {
+    "id": "kohaetrajnimit",
+    "name": "Koha e Trajnimit",
+    "package": "com.novark.kohaetrajnimit",
+    "webUrl": "/web/kohaetrajnimit/",
+    "status": "direct",
+    "download": {
+      "apk": "kohaetrajnimit.apk",
+      "version": "1.0.0",
+      "size": "3,8 MB"
+    },
+    "accent": "#22C55E",
+    "icon": "assets/apps/kohaetrajnimit/icon-256.webp",
+    "screenshots": [
+      "1.webp",
+      "2.webp",
+      "3.webp",
+      "4.webp"
+    ],
+    "privacySource": "kohaetrajnimit-privacy.html",
+    "tagline": {
+      "de": "Der Intervall-Timer fürs Training zu Hause – große Uhr, klare Töne.",
+      "en": "The interval timer for home workouts – big clock, clear tones.",
+      "sq": "Ora e intervaleve për trajnim në shtëpi – orë e madhe, tone të qarta."
+    },
+    "description": {
+      "de": "Koha e Trajnimit ist ein einfacher Intervall-Timer für das Training zu Hause: eine große Uhr mit laufenden Sekunden zeigt Trainings- und Pausenzeit. Nach jedem Training ertönt ein Stopp-Ton, nach jeder Pause ein anderer Ton für weiter – dazu Sprachansage, Countdown und Vibration. Programme aus benannten Übungen, Historie und Statistik. Auf Albanisch, Deutsch, Englisch und Tschechisch, ohne Konto, ohne Werbung, alle Daten bleiben auf dem Gerät.",
+      "en": "Koha e Trajnimit is a simple interval timer for home workouts: a big clock with moving seconds shows work and rest time. After each work phase a stop tone sounds, after each rest a different tone to carry on – plus voice announcements, countdown and vibration. Programs built from named exercises, history and statistics. In Albanian, German, English and Czech, no account, no ads, all data stays on your device.",
+      "sq": "Koha e Trajnimit është një orë e thjeshtë intervalesh për trajnim në shtëpi: një orë e madhe me sekonda që lëvizin tregon kohën e trajnimit dhe të pushimit. Pas çdo trajnimi bie një ton ndalimi, pas çdo pushimi një ton tjetër për vazhdim – plus njoftim me zë, numërim mbrapsht dhe dridhje. Programe me ushtrime me emra, historik dhe statistika. Në shqip, gjermanisht, anglisht dhe çekisht, pa llogari, pa reklama, të dhënat mbeten në pajisje."
+    },
+    "features": {
+      "de": [
+        [
+          "Große Uhr",
+          "Riesige Ziffern und ein Ring, der die Sekunden mitlaufen lässt – grün im Training, orange in der Pause."
+        ],
+        [
+          "Zwei klare Töne",
+          "Stopp-Ton nach dem Training, anderer Ton nach der Pause, eigener Ton bei jedem Übungswechsel."
+        ],
+        [
+          "Sprachansage",
+          "Countdown 3-2-1 und die nächste Übung werden angesagt, dazu Vibration."
+        ],
+        [
+          "Eigene Programme",
+          "Übungen mit Namen, Trainings- und Pausenzeit und Runden – per Ziehen sortieren. Schnellstart in einem Tipp."
+        ],
+        [
+          "Historie & Statistik",
+          "Minuten pro Woche, Serien, Kalender und deine häufigsten Übungen."
+        ],
+        [
+          "Läuft weiter",
+          "Bildschirm bleibt an; bei gesperrtem Handy kommen die Signale trotzdem pünktlich."
+        ]
+      ],
+      "en": [
+        [
+          "Big clock",
+          "Huge digits and a ring that moves with the seconds – green while working, orange while resting."
+        ],
+        [
+          "Two clear tones",
+          "A stop tone after work, a different tone after rest, its own tone at every exercise change."
+        ],
+        [
+          "Voice announcements",
+          "Countdown 3-2-1 and the next exercise are announced, plus vibration."
+        ],
+        [
+          "Your own programs",
+          "Named exercises with work and rest time and rounds – reorder by dragging. Quick start in one tap."
+        ],
+        [
+          "History & statistics",
+          "Minutes per week, streaks, calendar and your most frequent exercises."
+        ],
+        [
+          "Keeps going",
+          "The screen stays on; with the phone locked the signals still arrive on time."
+        ]
+      ],
+      "sq": [
+        [
+          "Orë e madhe",
+          "Shifra të mëdha dhe një unazë që lëviz me sekondat – jeshile në trajnim, portokalli në pushim."
+        ],
+        [
+          "Dy tone të qarta",
+          "Ton ndalimi pas trajnimit, ton tjetër pas pushimit, ton i veçantë në çdo ndërrim ushtrimi."
+        ],
+        [
+          "Njoftim me zë",
+          "Numërimi 3-2-1 dhe ushtrimi i radhës thuhen me zë, plus dridhje."
+        ],
+        [
+          "Programet e tua",
+          "Ushtrime me emra, kohë trajnimi e pushimi dhe raunde – rendit duke tërhequr. Nisje e shpejtë me një prekje."
+        ],
+        [
+          "Historik & statistika",
+          "Minuta në javë, seri ditësh, kalendar dhe ushtrimet më të shpeshta."
+        ],
+        [
+          "Vazhdon punën",
+          "Ekrani nuk fiket; edhe me telefon të kyçur sinjalet vijnë në kohë."
+        ]
+      ]
+    },
+    "del": {
+      "de": {
+        "steps": [
+          "{app} braucht <b>kein Konto</b> – es gibt nichts auf unseren Servern zu löschen.",
+          "Einzelne Programme und Einheiten löschst du direkt in der App.",
+          "Alles auf einmal: App deinstallieren bzw. in der Web-App die Website-Daten im Browser löschen."
+        ],
+        "inAppNote": "Alle Daten liegen nur auf deinem Gerät; wir haben keine Kopie.",
+        "partial": "Vorher sichern? <b>Einstellungen → JSON exportieren</b>."
+      },
+      "en": {
+        "steps": [
+          "{app} needs <b>no account</b> – there is nothing on our servers to delete.",
+          "Delete single programs and sessions directly in the app.",
+          "Everything at once: uninstall the app, or clear the site data in your browser for the web app."
+        ],
+        "inAppNote": "All data lives only on your device; we have no copy.",
+        "partial": "Back up first? <b>Settings → Export JSON</b>."
+      },
+      "sq": {
+        "steps": [
+          "{app} <b>nuk ka llogari</b> – nuk ka asgjë për të fshirë në serverët tanë.",
+          "Programet dhe seancat i fshin një nga një direkt në app.",
+          "Të gjitha njëherësh: çinstalo app-in, ose në web-app fshi të dhënat e faqes në shfletues."
+        ],
+        "inAppNote": "Të gjitha të dhënat janë vetëm në pajisjen tënde; ne nuk kemi kopje.",
+        "partial": "Do të ruash më parë? <b>Cilësimet → Eksporto JSON</b>."
+      }
     }
   }
 ]
